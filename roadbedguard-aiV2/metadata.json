@@ -1,0 +1,5 @@
+{
+  "name": "RoadbedGuard AI",
+  "description": "A comprehensive intelligent decision support system for roadbed health monitoring, disease diagnosis, and emergency repair planning. It integrates standard indicators, disaster prediction models, and an AI assistant for expert consultation.",
+  "requestFramePermissions": []
+}
